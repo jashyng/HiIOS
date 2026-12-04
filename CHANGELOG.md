@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+### 变更
+
+- 将仓库归属、GitHub 地址、Issue 追踪器、开发者邮箱及版权/ADR 署名迁移至 `jashyng` / `Jashon Yang <jashyng@gmail.com>`，保持制作期版本基线 `0.0.1` 不变。
+
 ### 修复
 
 - 修复 `SuitePager` 在初始 `selection` 非首项时未无动画对齐目标页横向偏移，以及首帧完成布局前可能由初始第 0 页位置反向覆盖外部 `selection` 的问题。

@@ -19,7 +19,7 @@ HiIOS（专名“HiIOS 效率库”，规则与文档叙述使用该专名，仓
   - 修改公开 API、模块划分或依赖配置时，必须同步记录至根 [`CHANGELOG.md`](CHANGELOG.md) 的 `## [Unreleased]` 节（版本更新说明唯一事实源）。
   - 变更平台/Swift 工具链/第三方依赖精确版本基线、消费接入方式、演进阶段或引入破坏性变更时，必须同步更新 [`docs/compatibility.md`](docs/compatibility.md) 与根 [`README.md`](README.md)。
   - 所有改动须通过 `./scripts/check.sh --docs-only`（或直接运行 `python3 scripts/verify_version_docs.py` 与 `python3 -m unittest discover -s scripts -p 'test_*.py'`）校验 `VERSION`、`CHANGELOG.md` 与 `docs/compatibility.md` 的完整性与同步状态；涉及代码或 `Package.swift` 改动时运行全量 `./scripts/check.sh`。
-- **按需查阅完整治理规则**：调整顶层家族/子模块结构、跨项目沉淀通用能力、评估维护期新增功能、切入 `1.0.0` 首发或切换项目版本批次前，读取 [`../tech-specs/common/adoption.md#4-效率库准入规则与两阶段门禁`](../tech-specs/common/adoption.md#4-效率库准入规则与两阶段门禁)（本机无同级目录时回退读取 GitHub `jashanyng/tech-specs` 同路径）。
+- **按需查阅完整治理规则**：调整顶层家族/子模块结构、跨项目沉淀通用能力、评估维护期新增功能、切入 `1.0.0` 首发或切换项目版本批次前，读取 [`../tech-specs/common/adoption.md#4-效率库准入规则与两阶段门禁`](../tech-specs/common/adoption.md#4-效率库准入规则与两阶段门禁)（本机无同级目录时回退读取 GitHub `jashyng/tech-specs` 同路径）。
 - **与消费端门禁正交**：HiIOS 效率库自身的三阶段演进与版本治理独立于消费项目两阶段依赖门禁（开发期 40 位 SHA 同级源码锁 / 发布期已发布固定版本），二者正交并存、互不替代。
 
 ## 消费项目的同级源码依赖
@@ -32,7 +32,7 @@ GitHub Trending 的独立限制见 [`docs/engineering/gh-trending.md`](docs/engi
 
 ### Issue tracker
 
-本仓库的 Issue 与规格说明使用 GitHub Issues（`jashanyng/HiIOS`，通过 `gh` CLI 操作）。详见 [`docs/agents/issue-tracker.md`](docs/agents/issue-tracker.md)。
+本仓库的 Issue 与规格说明使用 GitHub Issues（`jashyng/HiIOS`，通过 `gh` CLI 操作）。详见 [`docs/agents/issue-tracker.md`](docs/agents/issue-tracker.md)。
 
 ### Triage labels
 

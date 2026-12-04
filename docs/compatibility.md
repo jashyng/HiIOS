@@ -83,7 +83,7 @@ dependencies: [
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/jashanyng/HiIOS.git", exact: "1.0.0")
+    .package(url: "https://github.com/jashyng/HiIOS.git", exact: "1.0.0")
 ]
 ```
 

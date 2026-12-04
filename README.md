@@ -40,7 +40,7 @@ HiIOS 效率库版本号与 Git 标签统一采用无 `v` 前缀的裸 `x.y.z` �
 .package(path: "../HiIOS")
 
 // 发布期：锁定精确裸 x.y.z 标签
-.package(url: "https://github.com/jashanyng/HiIOS.git", exact: "1.0.0")
+.package(url: "https://github.com/jashyng/HiIOS.git", exact: "1.0.0")
 ```
 
 ## 日志默认脱敏策略
